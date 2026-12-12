@@ -1,0 +1,323 @@
+{
+  "errors": [],
+  "notes": [
+    {
+      "video_frames_decoded": 16,
+      "path": "samples/videos/bee-on-flower.webm"
+    }
+  ],
+  "load": {
+    "seconds": 1.284,
+    "dtype": "torch.bfloat16",
+    "rss_mb_after_load": 640.1
+  },
+  "ingest": [
+    {
+      "id": "image:cat.jpg",
+      "kind": "image",
+      "file": "cat.jpg",
+      "seconds": 0.587,
+      "ok": true
+    },
+    {
+      "id": "image:coffee.jpg",
+      "kind": "image",
+      "file": "coffee.jpg",
+      "seconds": 0.259,
+      "ok": true
+    },
+    {
+      "id": "image:matterhorn.jpg",
+      "kind": "image",
+      "file": "matterhorn.jpg",
+      "seconds": 0.244,
+      "ok": true
+    },
+    {
+      "id": "image:sunflowers.jpg",
+      "kind": "image",
+      "file": "sunflowers.jpg",
+      "seconds": 0.195,
+      "ok": true
+    },
+    {
+      "id": "image:golden-gate.jpg",
+      "kind": "image",
+      "file": "golden-gate.jpg",
+      "seconds": 0.331,
+      "ok": true
+    },
+    {
+      "id": "image:husky.jpg",
+      "kind": "image",
+      "file": "husky.jpg",
+      "seconds": 0.248,
+      "ok": true
+    },
+    {
+      "id": "image:locomotive.jpg",
+      "kind": "image",
+      "file": "locomotive.jpg",
+      "seconds": 0.214,
+      "ok": true
+    },
+    {
+      "id": "image:beach.jpg",
+      "kind": "image",
+      "file": "beach.jpg",
+      "seconds": 0.565,
+      "ok": true
+    },
+    {
+      "id": "video:bee-on-flower.webm",
+      "kind": "video",
+      "file": "bee-on-flower.webm",
+      "seconds": 1.521,
+      "ok": true
+    }
+  ],
+  "searches": [
+    {
+      "query": "a cup of cappuccino with foam",
+      "embed_seconds": 0.131,
+      "chroma_seconds": 0.0027,
+      "total_seconds": 0.134,
+      "hits": [
+        {
+          "id": "image:coffee.jpg",
+          "score": 0.2198,
+          "title": "Cappuccino at Sightglass Coffee",
+          "kind": "image"
+        },
+        {
+          "id": "image:cat.jpg",
+          "score": 0.0778,
+          "title": "Orange tabby cat",
+          "kind": "image"
+        },
+        {
+          "id": "image:beach.jpg",
+          "score": 0.0691,
+          "title": "White sand beach",
+          "kind": "image"
+        }
+      ]
+    },
+    {
+      "query": "a snowy mountain peak",
+      "embed_seconds": 0.035,
+      "chroma_seconds": 0.001,
+      "total_seconds": 0.036,
+      "hits": [
+        {
+          "id": "image:matterhorn.jpg",
+          "score": 0.2233,
+          "title": "Matterhorn from Domhuette",
+          "kind": "image"
+        },
+        {
+          "id": "image:beach.jpg",
+          "score": 0.1339,
+          "title": "White sand beach",
+          "kind": "image"
+        },
+        {
+          "id": "video:bee-on-flower.webm",
+          "score": 0.116,
+          "title": "Flying bee on a flower, slow motion",
+          "kind": "video"
+        }
+      ]
+    },
+    {
+      "query": "an orange cat looking at the camera",
+      "embed_seconds": 0.029,
+      "chroma_seconds": 0.0009,
+      "total_seconds": 0.03,
+      "hits": [
+        {
+          "id": "image:cat.jpg",
+          "score": 0.2482,
+          "title": "Orange tabby cat",
+          "kind": "image"
+        },
+        {
+          "id": "image:golden-gate.jpg",
+          "score": 0.1121,
+          "title": "Golden Gate Bridge at sunset",
+          "kind": "image"
+        },
+        {
+          "id": "video:bee-on-flower.webm",
+          "score": 0.0906,
+          "title": "Flying bee on a flower, slow motion",
+          "kind": "video"
+        }
+      ]
+    },
+    {
+      "query": "a steam train",
+      "embed_seconds": 0.024,
+      "chroma_seconds": 0.001,
+      "total_seconds": 0.025,
+      "hits": [
+        {
+          "id": "image:locomotive.jpg",
+          "score": 0.2037,
+          "title": "A steam locomotive",
+          "kind": "image"
+        },
+        {
+          "id": "video:bee-on-flower.webm",
+          "score": 0.1117,
+          "title": "Flying bee on a flower, slow motion",
+          "kind": "video"
+        },
+        {
+          "id": "image:cat.jpg",
+          "score": 0.1114,
+          "title": "Orange tabby cat",
+          "kind": "image"
+        }
+      ]
+    },
+    {
+      "query": "a bee visiting a flower",
+      "embed_seconds": 0.079,
+      "chroma_seconds": 0.0009,
+      "total_seconds": 0.08,
+      "hits": [
+        {
+          "id": "video:bee-on-flower.webm",
+          "score": 0.2908,
+          "title": "Flying bee on a flower, slow motion",
+          "kind": "video"
+        },
+        {
+          "id": "image:sunflowers.jpg",
+          "score": 0.1098,
+          "title": "Sunflowers",
+          "kind": "image"
+        },
+        {
+          "id": "image:cat.jpg",
+          "score": 0.0952,
+          "title": "Orange tabby cat",
+          "kind": "image"
+        }
+      ]
+    },
+    {
+      "query": "a sandy tropical beach",
+      "embed_seconds": 0.025,
+      "chroma_seconds": 0.0009,
+      "total_seconds": 0.025,
+      "hits": [
+        {
+          "id": "image:beach.jpg",
+          "score": 0.1682,
+          "title": "White sand beach",
+          "kind": "image"
+        },
+        {
+          "id": "image:cat.jpg",
+          "score": 0.0813,
+          "title": "Orange tabby cat",
+          "kind": "image"
+        },
+        {
+          "id": "image:sunflowers.jpg",
+          "score": 0.0685,
+          "title": "Sunflowers",
+          "kind": "image"
+        }
+      ]
+    },
+    {
+      "query": "the Golden Gate Bridge at sunset",
+      "embed_seconds": 0.029,
+      "chroma_seconds": 0.0008,
+      "total_seconds": 0.03,
+      "hits": [
+        {
+          "id": "image:golden-gate.jpg",
+          "score": 0.2499,
+          "title": "Golden Gate Bridge at sunset",
+          "kind": "image"
+        },
+        {
+          "id": "image:cat.jpg",
+          "score": 0.11,
+          "title": "Orange tabby cat",
+          "kind": "image"
+        },
+        {
+          "id": "image:matterhorn.jpg",
+          "score": 0.0606,
+          "title": "Matterhorn from Domhuette",
+          "kind": "image"
+        }
+      ]
+    },
+    {
+      "query": "a husky dog",
+      "embed_seconds": 0.023,
+      "chroma_seconds": 0.0034,
+      "total_seconds": 0.026,
+      "hits": [
+        {
+          "id": "image:husky.jpg",
+          "score": 0.1777,
+          "title": "Siberian Husky",
+          "kind": "image"
+        },
+        {
+          "id": "video:bee-on-flower.webm",
+          "score": 0.1465,
+          "title": "Flying bee on a flower, slow motion",
+          "kind": "video"
+        },
+        {
+          "id": "image:cat.jpg",
+          "score": 0.1317,
+          "title": "Orange tabby cat",
+          "kind": "image"
+        }
+      ]
+    }
+  ],
+  "image_search": {
+    "query_image": "coffee.jpg",
+    "seconds": 0.21,
+    "hits": [
+      {
+        "id": "image:coffee.jpg",
+        "score": 0.9997,
+        "title": "Cappuccino at Sightglass Coffee"
+      },
+      {
+        "id": "image:matterhorn.jpg",
+        "score": 0.5597,
+        "title": "Matterhorn from Domhuette"
+      },
+      {
+        "id": "image:golden-gate.jpg",
+        "score": 0.496,
+        "title": "Golden Gate Bridge at sunset"
+      }
+    ]
+  },
+  "index": {
+    "items": 9,
+    "chroma_mb": 0.627,
+    "peak_rss_mb": 2625.7,
+    "final_rss_mb": 2625.7
+  },
+  "summary": {
+    "images_ok": 8,
+    "videos_ok": 1,
+    "mean_image_ingest_s": 0.33,
+    "video_ingest_s": 1.521,
+    "mean_text_search_s": 0.048
+  }
+}

@@ -1,0 +1,9 @@
+{
+  "fastapi_broken": "0.165.1",
+  "error": "TypeError: get_logger() takes 1 positional argument but 3 positional arguments (and 1 keyword-only argument) were given",
+  "file": "fastapi/telemetry/_asgi.py",
+  "fastapi_working": "0.115.8",
+  "health": {"ok": true, "items": 9, "dtype": "torch.bfloat16"},
+  "search_query": {"query": "a bee visiting a flower", "k": 3},
+  "top_hit": {"id": "video:bee-on-flower.webm", "score": 0.2901}
+}
